@@ -36,15 +36,6 @@ Halaman ini terdiri dari 4 section utama:
 1. Buka file `eduwork - programming batch 11.html` di browser favorit Anda.
 2. Atau buka melalui VS Code dengan ekstensi "Live Server" untuk preview langsung.
 
-## File dalam Project
-
-| File | Keterangan |
-|------|------------|
-| `eduwork - programming batch 11.html` | Halaman utama profil biodata |
-| `README.md` | Dokumentasi project ini |
-| `index.html` | Landing page asli (project sebelumnya) |
-| `style.css` | Stylesheet landing page asli |
-| `script.js` | JavaScript landing page asli |
 
 ## Lisensi
 
