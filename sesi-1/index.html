@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Profile Biodata</title>
+<title>Dyy Workspaces</title>
 <style>
 * {
     margin: 0;
@@ -12,188 +12,179 @@
 }
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: #f4f4f4;
+    background: #c0c0e0;
     color: #333;
 }
 .container {
-    max-width: 1000px;
-    margin: 0 auto;
+    max-width: 900px;
+    margin: 20px auto;
     background: #fff;
-    padding: 30px;
-    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
 }
 
-/* Section 1: Menu */
-.menu {
-    background: #2d3436;
-    padding: 15px 0;
-    border-radius: 10px;
-    margin-bottom: 30px;
-}
-.menu table {
+/* ── Section 1: Navbar ── */
+.navbar {
     width: 100%;
-    border-collapse: separate;
-    border-spacing: 5px 0;
+    border-collapse: collapse;
 }
-.menu td {
-    text-align: center;
-    padding: 12px 0;
-    border-radius: 8px;
-    background: #636e72;
-    transition: background 0.3s;
+.navbar td {
+    padding: 12px 20px;
+    white-space: nowrap;
 }
-.menu td:hover {
-    background: #00b894;
-}
-.menu a {
-    color: #fff;
-    text-decoration: none;
+.navbar .brand {
     font-weight: bold;
     font-size: 15px;
+    color: #333;
+}
+.navbar .nav-links {
+    text-align: right;
+}
+.navbar .nav-links a {
+    color: #333;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 20px;
+}
+.navbar .nav-links a:hover {
+    text-decoration: underline;
 }
 
-/* Section 2: Judul dan Gambar */
-.header-section {
-    display: table;
+/* ── Section 2: Header (judul kiri, gambar kanan) ── */
+.section-header {
     width: 100%;
-    margin-bottom: 30px;
-    border-collapse: separate;
-    border-spacing: 0;
+    border-collapse: collapse;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
 }
-.header-section .judul {
-    display: table-cell;
-    width: 50%;
+.section-header .col-text {
+    padding: 40px 30px;
     vertical-align: middle;
-    padding-right: 40px;
-    padding-left: 20px;
-}
-.header-section .judul h1 {
-    font-size: 36px;
-    color: #2d3436;
-    margin-bottom: 12px;
-}
-.header-section .judul p {
-    font-size: 17px;
-    color: #636e72;
-}
-.header-section .gambar {
-    display: table-cell;
     width: 50%;
-    vertical-align: middle;
-    text-align: center;
-    padding-right: 20px;
 }
-.header-section .gambar img {
-    max-width: 280px;
-    height: auto;
-    border-radius: 50%;
-    border: 5px solid #6c5ce7;
-    box-shadow: 0 8px 20px rgba(108, 92, 231, 0.4);
+.section-header .col-text h1 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #222;
 }
-
-/* Section 3: Biodata 6 box */
-.biodata-section {
-    margin-bottom: 30px;
-}
-.biodata-section h2 {
-    margin-bottom: 25px;
-    color: #2d3436;
-    font-size: 28px;
-    text-align: center;
-    border-bottom: 3px solid #6c5ce7;
-    padding-bottom: 12px;
-    width: fit-content;
-    margin-left: auto;
-    margin-right: auto;
-}
-.biodata-section table {
-    width: 100%;
-    border-collapse: separate;
-    border-spacing: 15px;
-}
-.biodata-section td {
-    width: 33.33%;
-    text-align: center;
-}
-.biodata-section td .box {
-    background: #ffffff;
-    padding: 30px 20px;
-    border-radius: 15px;
-    border: 2px solid #dfe6e9;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
-    transition: all 0.3s ease;
-}
-.biodata-section td .box:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-    border-color: #6c5ce7;
-}
-.biodata-section td .box h3 {
-    font-size: 20px;
-    color: #6c5ce7;
-    margin-bottom: 12px;
-}
-.biodata-section td .box p {
-    font-size: 16px;
-    color: #2d3436;
-    font-weight: 500;
-}
-
-/* Section 4: Portfolio */
-.portfolio-section {
-    margin-bottom: 30px;
-}
-.portfolio-section h2 {
-    margin-bottom: 25px;
-    color: #2d3436;
-    font-size: 28px;
-    text-align: center;
-    border-bottom: 3px solid #e17055;
-    padding-bottom: 12px;
-    width: fit-content;
-    margin-left: auto;
-    margin-right: auto;
-}
-.portfolio-section table {
-    width: 100%;
-    border-collapse: separate;
-    border-spacing: 15px;
-}
-.portfolio-section td {
-    width: 50%;
-    vertical-align: top;
-}
-.portfolio-section .item {
-    background: #ffffff;
-    padding: 25px;
-    border-radius: 15px;
-    border: 2px solid #dfe6e9;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
-    transition: all 0.3s ease;
-}
-.portfolio-section .item:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
-    border-color: #e17055;
-}
-.portfolio-section .item h3 {
-    font-size: 20px;
-    color: #e17055;
-    margin-bottom: 12px;
-}
-.portfolio-section .item p {
-    font-size: 15px;
-    color: #636e72;
-    margin-bottom: 15px;
+.section-header .col-text p {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 16px;
     line-height: 1.5;
 }
-.portfolio-section .item img {
+.section-header .col-text .btn {
+    display: inline-block;
+    padding: 7px 16px;
+    border: 1px solid #aaa;
+    font-size: 13px;
+    color: #333;
+    text-decoration: none;
+    background: #fff;
+    cursor: pointer;
+}
+.section-header .col-text .btn:hover {
+    background: #f0f0f0;
+}
+.section-header .col-image {
+    width: 50%;
+    vertical-align: middle;
+    text-align: center;
+    background: #e0e0e0;
+    padding: 0;
+}
+.section-header .col-image .placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 240px;
+    background: #d0d0d0;
+    color: #888;
+    font-size: 20px;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+/* ── Section 3: Biodata ── */
+.section-biodata {
+    padding: 30px 20px;
+    border-bottom: 1px solid #ddd;
+}
+.section-biodata .title {
+    text-align: center;
+    margin-bottom: 6px;
+}
+.section-biodata .title h2 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #222;
+}
+.section-biodata .title p {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 20px;
+}
+.biodata-table {
     width: 100%;
-    max-height: 160px;
-    object-fit: cover;
-    border-radius: 10px;
-    border: 2px solid #e17055;
-    margin-top: 10px;
+    border-collapse: separate;
+    border-spacing: 8px;
+}
+.biodata-table td {
+    border: 1px solid #ddd;
+    padding: 14px 10px;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    background: #fafafa;
+    width: 33.33%;
+}
+
+/* ── Section 4: Portfolio ── */
+.section-portfolio {
+    padding: 30px 20px 40px;
+}
+.section-portfolio .title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.section-portfolio .title h2 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #222;
+}
+.portfolio-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 10px;
+}
+.portfolio-table td {
+    width: 33.33%;
+    vertical-align: top;
+    border: 1px solid #ddd;
+    padding: 0;
+    text-align: center;
+    background: #fafafa;
+}
+.portfolio-table .img-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 130px;
+    background: #d0d0d0;
+    color: #888;
+    font-size: 15px;
+    font-weight: 300;
+}
+.portfolio-table .proj-title {
+    font-size: 13px;
+    font-weight: bold;
+    color: #333;
+    padding: 8px 10px 2px;
+}
+.portfolio-table .proj-desc {
+    font-size: 12px;
+    color: #666;
+    padding: 0 10px 12px;
 }
 </style>
 </head>
@@ -201,99 +192,77 @@ body {
 
 <div class="container">
 
-    <!-- Section 1: Menu -->
-    <section class="menu">
-        <table>
-            <tr>
-                <td><a href="#home">Home</a></td>
-                <td><a href="#about">About</a></td>
-                <td><a href="#biodata">Biodata</a></td>
-                <td><a href="#portfolio">Portfolio</a></td>
-                <td><a href="#contact">Contact</a></td>
-            </tr>
-        </table>
-    </section>
+    <!-- Section 1: Navbar -->
+    <table class="navbar">
+        <tr>
+            <td class="brand">Brand</td>
+            <td class="nav-links">
+                <a href="#header">Header</a>
+                <a href="#biodata">Biodata</a>
+                <a href="#portfolio">Portofolio</a>
+            </td>
+        </tr>
+    </table>
 
-    <!-- Section 2: Judul di kiri dan gambar di kanan -->
-    <section class="header-section" id="home">
-        <div class="judul">
-            <h1>Halo, Saya Dyy</h1>
-            <p>Web Developer &amp; Designer</p>
-        </div>
-        <div class="gambar">
-            <img src="profile.jpg" alt="Foto Profil" />
-        </div>
-    </section>
+    <!-- Section 2: Judul di kiri, gambar di kanan -->
+    <table class="section-header" id="header">
+        <tr>
+            <td class="col-text">
+                <h1>Selamat Datang di Dyy Workspaces</h1>
+                <p>ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini</p>
+                <a href="#" class="btn">Pelajari Lebih Lanjut</a>
+            </td>
+            <td class="col-image">
+                <div class="placeholder">600 × 400</div>
+            </td>
+        </tr>
+    </table>
 
     <!-- Section 3: Biodata dengan 6 box -->
-    <section class="biodata-section" id="biodata">
-        <h2>Biodata</h2>
-        <table>
+    <div class="section-biodata" id="biodata">
+        <div class="title">
+            <h2>About Us</h2>
+            <p>A brief introduction about Us</p>
+        </div>
+        <table class="biodata-table">
             <tr>
-                <td>
-                    <div class="box">
-                        <h3>Nama Lengkap</h3>
-                        <p>Dyy Wira</p>
-                    </div>
-                </td>
-                <td>
-                    <div class="box">
-                        <h3>Tanggal Lahir</h3>
-                        <p>08 Desember 2006</p>
-                    </div>
-                </td>
-                <td>
-                    <div class="box">
-                        <h3>Alamat</h3>
-                        <p>C:\bootcamp 11 - eduwork</p>
-                    </div>
-                </td>
+                <td>Our comunity</td>
+                <td>Education</td>
+                <td>Pekerjaan</td>
             </tr>
             <tr>
-                <td>
-                    <div class="box">
-                        <h3>Email</h3>
-                        <p>dyy@example.com</p>
-                    </div>
-                </td>
-                <td>
-                    <div class="box">
-                        <h3>Telepon</h3>
-                        <p>08123456789</p>
-                    </div>
-                </td>
-                <td>
-                    <div class="box">
-                        <h3>Pendidikan</h3>
-                        <p>SMK / Sederajat</p>
-                    </div>
-                </td>
+                <td>Contact</td>
+                <td>Hobi</td>
+                <td><Address></Address></td>
             </tr>
         </table>
-    </section>
+    </div>
 
-    <!-- Section 4: Portfolio -->
-    <section class="portfolio-section" id="portfolio">
-        <h2>Portfolio</h2>
-        <table>
+    <!-- Section 4: Portfolio (3 kolom) -->
+    <div class="section-portfolio" id="portfolio">
+        <div class="title">
+            <h2>Portofolio</h2>
+        </div>
+        <table class="portfolio-table">
             <tr>
                 <td>
-                    <div class="item">
-                        <h3>Projek Website 1</h3>
-                        <p>Deskripsi singkat tentang projek pertama yang telah dikerjakan.</p>
-                        <img src="port1.jpg" alt="Portfolio 1" />
-                    </div>
+                    <div class="img-placeholder">350 × 200</div>
+                    <div class="proj-title">Proyek 1</div>
+                    <div class="proj-desc">Deskripsi proyek 1.</div>
                 </td>
                 <td>
-                    <div class="item">
-                        <h3>Projek Website 2</h3>
-                        <p>Deskripsi singkat tentang projek kedua yang telah dikerjakan.</p>
-                        <img src="port2.jpg" alt="Portfolio 2" />
-                    </div>
+                    <div class="img-placeholder">350 × 200</div>
+                    <div class="proj-title">Proyek 2</div>
+                    <div class="proj-desc">Deskripsi proyek 2.</div>
+                </td>
+                <td>
+                    <div class="img-placeholder">350 × 200</div>
+                    <div class="proj-title">Proyek 3</div>
+                    <div class="proj-desc">Deskripsi proyek 3.</div>
                 </td>
             </tr>
         </table>
-    </section>
+    </div>
 
 </div>
 
