@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 200" width="350" height="200">
+  <!-- Background split -->
+  <rect width="175" height="200" fill="#f5f5f5"/>
+  <rect x="175" y="0" width="175" height="200" fill="#f7c948"/>
+  <!-- Left side UI mockup -->
+  <rect x="10" y="15" width="155" height="20" rx="4" fill="#e0e0e0"/>
+  <text x="20" y="30" font-family="Arial" font-size="10" fill="#666">Dashboard</text>
+  <rect x="10" y="42" width="155" height="12" rx="3" fill="#e8e8e8"/>
+  <rect x="10" y="60" width="155" height="12" rx="3" fill="#e8e8e8"/>
+  <rect x="10" y="78" width="155" height="12" rx="3" fill="#e8e8e8"/>
+  <!-- Cards on left -->
+  <rect x="10" y="100" width="68" height="55" rx="6" fill="white" stroke="#ddd" stroke-width="1"/>
+  <rect x="20" y="110" width="40" height="6" rx="2" fill="#53c172"/>
+  <text x="20" y="132" font-family="Arial" font-size="14" font-weight="bold" fill="#333">87%</text>
+  <text x="20" y="147" font-family="Arial" font-size="8" fill="#999">Growth</text>
+  <rect x="88" y="100" width="68" height="55" rx="6" fill="white" stroke="#ddd" stroke-width="1"/>
+  <rect x="98" y="110" width="40" height="6" rx="2" fill="#ff6b6b"/>
+  <text x="98" y="132" font-family="Arial" font-size="14" font-weight="bold" fill="#333">42</text>
+  <text x="98" y="147" font-family="Arial" font-size="8" fill="#999">Projects</text>
+  <!-- Right side: person illustration -->
+  <!-- Body -->
+  <rect x="195" y="120" width="110" height="80" rx="8" fill="#6c5ce7"/>
+  <!-- Head -->
+  <ellipse cx="250" cy="95" rx="38" ry="42" fill="#f5c5a3"/>
+  <!-- Hair -->
+  <ellipse cx="250" cy="62" rx="38" ry="20" fill="#2b1d0e"/>
+  <!-- Eyes -->
+  <ellipse cx="237" cy="92" rx="5" ry="5" fill="white"/>
+  <ellipse cx="263" cy="92" rx="5" ry="5" fill="white"/>
+  <ellipse cx="237" cy="93" rx="3" ry="3" fill="#2b1d0e"/>
+  <ellipse cx="263" cy="93" rx="3" ry="3" fill="#2b1d0e"/>
+  <!-- Mouth -->
+  <path d="M241 108 Q250 116 259 108" stroke="#c0724a" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Collar -->
+  <polygon points="235,120 250,135 220,145 205,125" fill="white" opacity="0.4"/>
+  <polygon points="265,120 250,135 280,145 295,125" fill="white" opacity="0.4"/>
+  <!-- Bottom label -->
+  <rect x="0" y="182" width="350" height="18" fill="#e0e0e0"/>
+  <text x="100" y="195" font-family="Arial" font-size="9" fill="#666">UI/UX Portfolio Design</text>
+</svg>

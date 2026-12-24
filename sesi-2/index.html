@@ -1,86 +1,113 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dyy Workspaces</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dyy Workspaces</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="container">
+  <!-- Section 1: Navbar -->
+  <nav class="navbar">
+    <div class="nav-brand">Dyy Workspaces</div>
+    <ul class="nav-links">
+      <li><a href="#header">Beranda</a></li>
+      <li><a href="#biodata">About Us</a></li>
+      <li><a href="#portfolio">Portofolio</a></li>
+    </ul>
+  </nav>
 
-    <!-- Section 1: Menu -->
-    <nav class="menu">
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#biodata">Biodata</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+  <main class="container">
 
-    <!-- Section 2: Judul di kiri dan gambar di kanan -->
-    <header class="hero" id="home">
-        <div class="hero-text">
-            <h1>Selamat datang di Dyy Workspaces</h1>
-            <p>Web Developer &amp; Designer</p>
-        </div>
-        <div class="hero-image">
-            <img src="images/profile.svg" alt="Foto Profil">
-        </div>
-    </header>
+    <!-- Section 2: Hero - judul kiri, gambar kanan -->
+    <section class="hero" id="header">
+      <div class="hero-text">
+        <h1>Selamat Datang di Dyy Workspaces</h1>
+        <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini</p>
+        <a href="#biodata" class="btn-primary">Pelajari Lebih Lanjut</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/profile.svg" alt="Ilustrasi Profil">
+      </div>
+    </section>
 
-    <!-- Section 3: Biodata dengan 6 box -->
+    <!-- Section 3: Biodata 6 box -->
     <section class="biodata" id="biodata">
-        <h2>Biodata</h2>
-        <div class="biodata-grid">
-            <div class="bio-box">
-                <h3>Nama Lengkap</h3>
-                <p></p>
-            </div>
-            <div class="bio-box">
-                <h3>Tanggal Lahir</h3>
-                <p></p>
-            </div>
-            <div class="bio-box">
-                <h3>Alamat</h3>
-                <p></p>
-            </div>
-            <div class="bio-box">
-                <h3>Email</h3>
-                <p></p>
-            </div>
-            <div class="bio-box">
-                <h3>Telepon</h3>
-                <p></p>
-            </div>
-            <div class="bio-box">
-                <h3>Pendidikan</h3>
-                <p></p>
-            </div>
+      <div class="section-title">
+        <h2>About Us</h2>
+        <p>A brief introduction about Us</p>
+      </div>
+      <div class="biodata-grid">
+        <div class="bio-box">
+          <span class="bio-label">Role</span>
+          <span class="bio-value">Full Stack Developer</span>
         </div>
+        <div class="bio-box">
+          <span class="bio-label">Experience</span>
+          <span class="bio-value">3+ Years</span>
+        </div>
+        <div class="bio-box">
+          <span class="bio-label">Tech Stack</span>
+          <span class="bio-value">React, Node.js, MySQL</span>
+        </div>
+        <div class="bio-box">
+          <span class="bio-label">Contact:</span>
+          <span class="bio-value">dodi@example.com</span>
+        </div>
+        <div class="bio-box">
+          <span class="bio-label">Location:</span>
+          <span class="bio-value">Surabaya, Indonesia</span>
+        </div>
+        <div class="bio-box">
+          <span class="bio-label">Avaliable For</span>
+          <span class="bio-value">Freelance / Full-time</span>
+        </div>
+      </div>
     </section>
 
-    <!-- Section 4: Portfolio -->
+    <!-- Section 4: Portfolio 3 kolom -->
     <section class="portfolio" id="portfolio">
-        <h2>Portfolio</h2>
-        <div class="portfolio-grid">
-            <div class="portfolio-item">
-                <h3>Projek Website 1</h3>
-                <p>Deskripsi singkat tentang projek pertama yang telah dikerjakan.</p>
-                <img src="images/portfolio1.svg" alt="Portfolio 1">
-            </div>
-            <div class="portfolio-item">
-                <h3>Projek Website 2</h3>
-                <p>Deskripsi singkat tentang projek kedua yang telah dikerjakan.</p>
-                <img src="images/portfolio2.svg" alt="Portfolio 2">
-            </div>
+      <div class="section-title">
+        <h2>Portofolio</h2>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="images/portfolio1.svg" alt="Portfolio 1">
+          </div>
+          <div class="portfolio-info">
+            <h3>Proyek 1</h3>
+            <p>Deskripsi proyek 1.</p>
+          </div>
         </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="images/portfolio2.svg" alt="Portfolio 2">
+          </div>
+          <div class="portfolio-info">
+            <h3>Proyek 2</h3>
+            <p>Deskripsi proyek 2.</p>
+          </div>
+        </div>
+        <div class="portfolio-card">
+          <div class="portfolio-img">
+            <img src="images/portfolio3.svg" alt="Portfolio 3">
+          </div>
+          <div class="portfolio-info">
+            <h3>Proyek 3</h3>
+            <p>Deskripsi proyek 3.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-</div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Dyy Workspaces. All rights reserved.</p>
+  </footer>
 
 </body>
 </html>
