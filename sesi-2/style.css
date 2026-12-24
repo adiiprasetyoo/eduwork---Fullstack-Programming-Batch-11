@@ -1,0 +1,288 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Section 1: Menu */
+.menu {
+    background: linear-gradient(90deg, #2d3436, #636e72);
+    padding: 15px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.menu ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+.menu li {
+    margin: 0 20px;
+}
+
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    background: #00b894;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Section 2: Hero - Judul kiri, gambar kanan */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    margin: 30px 0;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    color: #6c5ce7;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #636e72;
+}
+
+.hero-image img {
+    max-width: 100%;
+    border-radius: 20px;
+    border: 5px solid #6c5ce7;
+    box-shadow: 0 8px 20px rgba(108, 92, 231, 0.4);
+}
+
+/* Section 3: Biodata 6 box */
+.biodata {
+    margin: 30px 0;
+}
+
+.biodata h2 {
+    font-size: 32px;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.biodata-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.bio-box {
+    background: linear-gradient(145deg, #ffffff, #f1f2f6);
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    border: 2px solid #00cec9;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.bio-box:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+    border-color: #00b894;
+}
+
+.bio-box h3 {
+    font-size: 20px;
+    color: #00b894;
+    margin-bottom: 10px;
+}
+
+.bio-box p {
+    font-size: 16px;
+    color: #2d3436;
+    font-weight: 500;
+}
+
+/* Section 4: Portfolio */
+.portfolio {
+    margin: 30px 0;
+}
+
+.portfolio h2 {
+    font-size: 32px;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.portfolio-item {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+    border-left: 5px solid #e17055;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+    border-left-color: #00cec9;
+}
+
+.portfolio-item h3 {
+    font-size: 22px;
+    color: #d63031;
+    margin-bottom: 10px;
+}
+
+.portfolio-item p {
+    font-size: 16px;
+    color: #636e72;
+    margin-bottom: 15px;
+}
+
+.portfolio-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 3px solid #e17055;
+}
+
+/* ==================== MEDIA QUERIES ==================== */
+
+/* Tablet: 768px - 1024px */
+@media (max-width: 1024px) {
+    .container {
+        padding: 15px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 30px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+        text-align: center;
+    }
+
+    .hero-text p {
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .hero-image {
+        display: flex;
+        justify-content: center;
+    }
+
+    .hero-image img {
+        max-width: 300px;
+        max-height: 300px;
+    }
+
+    .biodata-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile: < 768px */
+@media (max-width: 768px) {
+    .container {
+        padding: 10px;
+    }
+
+    .menu ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu li {
+        margin: 10px 0;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 25px;
+    }
+
+    .hero-text h1 {
+        font-size: 26px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .hero-image img {
+        max-width: 250px;
+        max-height: 250px;
+    }
+
+    .biodata h2,
+    .portfolio h2 {
+        font-size: 24px;
+    }
+
+    .biodata-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bio-box {
+        padding: 20px;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .portfolio-item {
+        padding: 20px;
+    }
+
+    .portfolio-item img {
+        height: 150px;
+    }
+}
